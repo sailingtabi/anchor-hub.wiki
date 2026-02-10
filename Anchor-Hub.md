@@ -1,3 +1,0 @@
-<img src="https://sailingtabi.com/wp-content/uploads/2026/02/anchor_hub_icon_001.png" alt="Anchor Hub icon" width="200" height="200">
-
-Anchor Hub is an iOS app. The idea is that I wanted to build my own anchor watch app that hopefully other boaters want to use as well. Collectively, boaters can save anchoring history with notes and rates and share with others. This can be beneficial when a boater is looking for possible anchorage in unfamiliar water. I also implemented a feature to watch anchor remotely. 
