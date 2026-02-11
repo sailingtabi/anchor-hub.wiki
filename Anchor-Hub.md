@@ -37,4 +37,5 @@ Expand the details we can share for anchoring records? This may be helpful when 
 * There is a flag button to report the anchor records if you have a concern. Let’s keep this community safe together.
 * If you sign in to this app using Google or Apple, your data will be connected to your identity so that you can sign off and sign in anytime and keep your data manageable by yourself. 
 
-### Fair winds!
+
+Fair winds!
