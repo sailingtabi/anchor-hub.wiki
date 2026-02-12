@@ -19,15 +19,6 @@ Anchor Hub is a mobile app to monitor your boat position and you can set an aler
 * Save and share the records with rates and notes
 * Search shared records on a map
 
-## Background
-
-I basically built an app that I'm going to use myself, and that's exactly what this app is. I started my sailing life without having a boat slip and I relied on an anchor watch app from day one. There are many similar apps but I often found some features are limited to paid users, and it was difficult to find the one I like. Then, I started this project thinking this app would be easy enough to build on my own. If I can build the one I really like, then I hope many boaters out there may like this app as well.
-
-
-## Future
-
-Expand the details we can share for anchoring records? This may be helpful when searching for anchorage for your particular boat and the weather condition. 
-
 ## User manual
 
 * Please enable Location and Notification on the app’s settings.
@@ -36,6 +27,16 @@ Expand the details we can share for anchoring records? This may be helpful when 
 * The information shown to others is very limited. The only identifiable one is “Boat Name” at the moment, and it is blank by default. The title and the note are free text and editable at any moment. Please use them wisely so that these records can help others. 
 * There is a flag button to report the anchor records if you have a concern. Let’s keep this community safe together.
 * If you sign in to this app using Google or Apple, your data will be connected to your identity so that you can sign off and sign in anytime and keep your data manageable by yourself. 
+
+## Background
+
+I basically built an app that I'm going to use myself, and that's exactly what this app is. I started my sailing life without having a boat slip and I relied on an anchor watch app from day one. There are many similar apps but I often found some features are limited to paid users, and it was difficult to find the one I like. Then, I started this project thinking this app would be easy enough to build on my own. If I can build the one I really like, then I hope many boaters out there may like this app as well.
+
+
+## Future
+
+Should we expand the details we can share for anchoring records? This may be helpful when searching for anchorage for your particular boat and the weather condition. 
+
 
 
 Fair winds!
