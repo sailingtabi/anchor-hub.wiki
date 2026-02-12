@@ -26,7 +26,7 @@ Anchor Hub is a mobile app to monitor your boat position and you can set an aler
 * Saved records are shared and searchable on the map. If you don’t want to share the record, don’t save it.
 * The information shown to others is very limited. The only identifiable one is “Boat Name” at the moment, and it is blank by default. The title and the note are free text and editable at any moment. Please use them wisely so that these records can help others. 
 * There is a flag button to report the anchor records if you have a concern. Let’s keep this community safe together.
-* If you sign in to this app using Google or Apple, your data will be connected to your identity so that you can sign off and sign in anytime and keep your data manageable by yourself. 
+* If you sign in to this app using Google or Apple, your data will be connected to your identity so that you can sign out and sign in anytime and keep your data manageable by yourself. 
 
 ## Background
 
