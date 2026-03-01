@@ -12,7 +12,7 @@ Monitor your boat position both on and off the boat and get alerts when drift. S
 
 Anchor Hub is a mobile app to monitor your boat position and you can set an alert notification if your boat moves to outside of allowed circular position. You can save the monitoring record for your own history and also share them to others with rates and notes. This app includes the feature to search the shared records on a map. This will be useful for searching an anchorage when a boater is exploring in unfamiliar water. This app also includes a way to monitor a boat position remotely. This feature requires 2 devices with this app installed and the internet connections to both devices.
 
-## Features
+## Main Features
 
 * Monitor boat position - Easy operation. Just press start button
 * Monitor boat position remotely using 2 devices with internet connections
@@ -23,7 +23,7 @@ Anchor Hub is a mobile app to monitor your boat position and you can set an aler
 
 * Please enable Location and Notification on the app’s settings.
 * Location must be set to “Always” to stay on anchor watch even if the app gets moved to background.
-* Saved records are shared and searchable on the map. If you don’t want to share the record, don’t save it.
+* Saved records are shared and searchable on the map. You can opt not to share the watch records to others by not saving them.
 * The information shown to others is very limited. The only identifiable one is “Boat Name” at the moment, and it is blank by default. The title and the note are free text and editable at any moment. Please use them wisely so that these records can help others. 
 * There is a flag button to report the anchor records if you have a concern. Let’s keep this community safe together.
 * If you sign in to this app using Google or Apple, your data will be connected to your identity so that you can sign out and sign in anytime and keep your data manageable by yourself. 
