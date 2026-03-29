@@ -37,6 +37,15 @@ I basically built an app that I'm going to use myself, and that's exactly what t
 
 Should we expand the details we can share for anchoring records? This may be helpful when searching for anchorage for your particular boat and the weather condition. 
 
+## Version History
 
+* 0.9.2 Bug fixes around remote anchor watch functionalities. Added state persistence to avoid lost anchor watch sessions. No UI changes.
+* 0.9.1 Bug fixes, increasing data connectivity tolerance by decoupling database updates. Minor UI change.
+* 0.9.0 Initial release on Apple App Store.
+
+## Contact
+* https://www.instagram.com/sailingtabi/
+* https://www.facebook.com/sailingtabi
+* Or create an issue if you’re a GitHub user
 
 Fair winds!
