@@ -39,6 +39,7 @@ Should we expand the details we can share for anchoring records? This may be hel
 
 ## Version History
 
+* 0.9.3 Bug fixes around authentication. No UI changes.
 * 0.9.2 Bug fixes around remote anchor watch functionalities. Added state persistence to avoid lost anchor watch sessions. No UI changes.
 * 0.9.1 Bug fixes, increasing data connectivity tolerance by decoupling database updates. Minor UI change.
 * 0.9.0 Initial release on Apple App Store.
