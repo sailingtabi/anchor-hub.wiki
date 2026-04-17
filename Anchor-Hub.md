@@ -21,6 +21,9 @@ Anchor Hub is a mobile app to monitor your boat position and you can set an aler
 * Save and share the records with rates and notes
 * Search shared records on a map
 
+## Price
+Free!
+
 ## User manual
 
 * Please enable Location and Notification on the app’s settings.
@@ -41,6 +44,7 @@ Should we expand the details we can share for anchoring records? This may be hel
 
 ## Version History
 
+* 0.9.4 Filter out low accuracy location data. Removed accuracy display for remote anchor watch sessions.
 * 0.9.3 Bug fixes around authentication. No UI changes.
 * 0.9.2 Bug fixes around remote anchor watch functionalities. Added state persistence to avoid lost anchor watch sessions. No UI changes.
 * 0.9.1 Bug fixes, increasing data connectivity tolerance by decoupling database updates. Minor UI change.
