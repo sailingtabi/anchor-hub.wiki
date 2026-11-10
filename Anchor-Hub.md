@@ -44,6 +44,9 @@ Should we expand the details we can share for anchoring records? This may be hel
 
 ## Version History
 
+* 0.9.7 Minimum iOS requirement is now iOS17. Control buttons to adjust anchor watch location and radius are now taking long press gestures.
+* 0.9.6 Bug fix for when sharing anchor id.
+* 0.9.5 Added Marketing URL
 * 0.9.4 Filter out low accuracy location data. Removed accuracy display for remote anchor watch sessions.
 * 0.9.3 Bug fixes around authentication. No UI changes.
 * 0.9.2 Bug fixes around remote anchor watch functionalities. Added state persistence to avoid lost anchor watch sessions. No UI changes.
