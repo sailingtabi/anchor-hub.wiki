@@ -1,6 +1,7 @@
 <img src="https://sailingtabi.com/wp-content/uploads/2026/02/anchor_hub_icon_001.png" alt="Anchor Hub icon" width="200" height="200">
 
-[Anchor Hub (Apple App Store)](https://apps.apple.com/us/app/anchor-hub/id6758026144)
+* [Anchor Hub (Apple App Store)](https://apps.apple.com/us/app/anchor-hub/id6758026144)
+* [https://anchor-hub.sailingtabi.com (web version)](https://anchor-hub.sailingtabi.com)
 
 ## What is it?
 
