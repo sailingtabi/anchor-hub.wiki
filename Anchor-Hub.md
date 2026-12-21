@@ -45,6 +45,7 @@ Should we expand the details we can share for anchoring records? This may be hel
 
 ## Version History
 
+* 0.9.8 Show latitude and longitude on history detail and search detail pages, and added buttons to open Map app.
 * 0.9.7 Minimum iOS requirement is now iOS17. Control buttons to adjust anchor watch location and radius are now taking long press gestures.
 * 0.9.6 Bug fix for when sharing anchor id.
 * 0.9.5 Added Marketing URL
